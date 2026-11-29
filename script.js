@@ -52,7 +52,7 @@ equal.addEventListener("click", () => {
         }
 
         input.value = Number.isInteger(result) ? result : result.toFixed(2);
-        addToHistory(expression, input.value);
+        addToHistory(inputValue, input.value);
     }
     catch (error) {
         alert("Error: " + error.message);
